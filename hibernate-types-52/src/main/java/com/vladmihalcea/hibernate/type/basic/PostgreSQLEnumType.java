@@ -8,6 +8,8 @@ import java.sql.SQLException;
 import java.sql.Types;
 
 /**
+ * Maps a Java Enum to a PostgreSQL ENUM column type.
+ *
  * @author Vlad Mihalcea
  */
 public class PostgreSQLEnumType extends org.hibernate.type.EnumType {
