@@ -31,14 +31,14 @@ public class PostgreSQLIntervalTypeTest extends AbstractPostgreSQLIntegrationTes
         doInJPA(entityManager -> {
             WorkShift intervalEntity = new WorkShift();
             intervalEntity.setId(1L);
-            intervalEntity.setInterval(duration);
+            intervalEntity.setDuration(duration);
 
             entityManager.persist(intervalEntity);
         });
 
         doInJPA(entityManager -> {
             WorkShift result = entityManager.find(WorkShift.class, 1L);
-            assertEquals(duration, result.getInterval());
+            assertEquals(duration, result.getDuration());
         });
     }
 
@@ -47,14 +47,14 @@ public class PostgreSQLIntervalTypeTest extends AbstractPostgreSQLIntegrationTes
     public static class WorkShift extends BaseEntity {
 
         @Column(columnDefinition = "interval")
-        private Duration interval;
+        private Duration duration;
 
-        public Duration getInterval() {
-            return interval;
+        public Duration getDuration() {
+            return duration;
         }
 
-        public void setInterval(Duration interval) {
-            this.interval = interval;
+        public void setDuration(Duration duration) {
+            this.duration = duration;
         }
     }
 }
