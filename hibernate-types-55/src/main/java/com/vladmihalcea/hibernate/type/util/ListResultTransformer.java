@@ -14,20 +14,13 @@ import java.util.List;
  * <p>
  * For more details about how to use it, check out <a href="https://vladmihalcea.com/hibernate-resulttransformer/">this article</a> on <a href="https://vladmihalcea.com/">vladmihalcea.com</a>.
  *
+ * @deprecated use {@link com.vladmihalcea.hibernate.query.ListResultTransformer} instead
+ *
  * @author Vlad Mihalcea
  * @since 2.9.0
  */
+@Deprecated
 @FunctionalInterface
-public interface ListResultTransformer extends ResultTransformer {
+public interface ListResultTransformer extends com.vladmihalcea.hibernate.query.ListResultTransformer {
 
-    /**
-     * Default implementation returning the tuples list as-is.
-     *
-     * @param tuples tuples list
-     * @return tuples list
-     */
-    @Override
-    default List transformList(List tuples) {
-        return tuples;
-    }
 }
