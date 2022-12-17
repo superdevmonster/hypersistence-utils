@@ -16,8 +16,11 @@ import java.util.function.Supplier;
  */
 public class HibernateRepositoryImpl<T> implements HibernateRepository<T> {
 
-    @PersistenceContext
-    private EntityManager entityManager;
+    private final EntityManager entityManager;
+
+    public HibernateRepositoryImpl(EntityManager entityManager) {
+        this.entityManager = entityManager;
+    }
 
     @Override
     public List<T> findAll() {
