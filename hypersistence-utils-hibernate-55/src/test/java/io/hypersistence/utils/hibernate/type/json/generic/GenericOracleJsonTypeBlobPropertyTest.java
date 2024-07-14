@@ -24,7 +24,7 @@ public class GenericOracleJsonTypeBlobPropertyTest extends AbstractOracleIntegra
     @Override
     protected Class<?>[] entities() {
         return new Class<?>[]{
-                Book.class
+            Book.class
         };
     }
 
