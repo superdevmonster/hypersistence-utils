@@ -5,16 +5,9 @@ import jakarta.persistence.*;
 import org.hibernate.annotations.Type;
 import org.hibernate.query.Query;
 import org.hibernate.query.TypedParameterValue;
-import org.junit.Before;
 import org.junit.Test;
 
-import javax.sql.DataSource;
-import java.sql.Connection;
-import java.sql.SQLException;
-import java.sql.Statement;
-
 import static org.junit.Assert.assertArrayEquals;
-import static org.junit.Assert.fail;
 
 /**
  * @author Nikita Konev

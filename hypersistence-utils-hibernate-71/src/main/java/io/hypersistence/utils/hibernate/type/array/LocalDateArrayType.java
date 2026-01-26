@@ -23,8 +23,8 @@ import java.util.Properties;
 @Deprecated
 public class LocalDateArrayType extends AbstractArrayType<java.time.LocalDate[]> {
 
-    public static final io.hypersistence.utils.hibernate.type.array.LocalDateArrayType INSTANCE =
-        new io.hypersistence.utils.hibernate.type.array.LocalDateArrayType();
+    public static final LocalDateArrayType INSTANCE =
+        new LocalDateArrayType();
 
     public LocalDateArrayType() {
         super(
